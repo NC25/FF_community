@@ -125,11 +125,11 @@ Phase 0 has almost no logic, so testing means: **everything starts, the pieces t
 **Screens:** home feed, question page, ask-a-question form, profile (basic), fake login
 
 **Tasks**
-- [ ] Feed with Recent / Unanswered tabs
-- [ ] Question page with answers, votes, "best answer" button for the asker
-- [ ] Ask form with player search/tagging
-- [ ] Loading and error states
-- [ ] End-to-end test (Playwright): log in → ask → second user answers → asker picks best
+- [x] Feed with Recent / Unanswered tabs, "Load more" pages
+- [x] Question page with answers, votes, comments, league context, "best answer" button for the asker
+- [x] Ask form with player search/tagging and tags
+- [x] Loading and error states ("Try again" when the server is down)
+- [x] End-to-end test (Playwright, phone-sized): log in → ask → second user answers → asker upvotes and picks best; also runs on GitHub
 
 **Done when:** two fake users can complete the core loop on a phone-sized screen. **Milestone M2.**
 

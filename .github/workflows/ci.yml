@@ -53,3 +53,43 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+
+  e2e:
+    # A real browser clicks through ask -> answer -> vote -> best answer (PLAN.md Phase 3).
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: ffcommunity
+          POSTGRES_PASSWORD: ffcommunity
+          POSTGRES_DB: ffcommunity
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U ffcommunity"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      PYTHON: python
+      E2E_DATABASE_URL: postgresql+psycopg://ffcommunity:ffcommunity@localhost:5432/ffcommunity_e2e
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - run: pip install -r backend/requirements.txt
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+        working-directory: frontend
+      - run: npx playwright install --with-deps chromium
+        working-directory: frontend
+      - run: npx playwright test
+        working-directory: frontend
