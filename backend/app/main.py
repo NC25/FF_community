@@ -11,6 +11,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from . import db
+from .api import community, questions
 from .config import get_settings
 
 log = logging.getLogger("ff_community")
@@ -41,3 +42,7 @@ def health_db():
         log.warning("database health check failed: %s", e)
         return JSONResponse(status_code=503, content={"status": "error", "detail": "database unreachable"})
     return {"status": "ok"}
+
+
+app.include_router(questions.router)
+app.include_router(community.router)

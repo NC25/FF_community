@@ -18,7 +18,10 @@ def test_seed_creates_a_usable_community(db):
     assert q.status == "answered" and q.answer_count == 2 and q.score == 1
     assert {p["name"] for p in q.context_snapshot["roster"]} >= {"Derrick Henry", "Garrett Wilson"}
     best = db.scalar(select(Answer).where(Answer.question_id == q.id, Answer.is_best))
-    assert best.score == 2 and db.get(User, best.author_id).reputation == 20
+    db.refresh(best)
+    author = db.get(User, best.author_id)
+    db.refresh(author)
+    assert best.score == 2 and author.reputation == 2 * 10 + 15  # two upvotes + best answer
 
 
 def test_no_player_is_on_two_teams_in_one_league(db):

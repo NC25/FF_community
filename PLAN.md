@@ -98,7 +98,7 @@ Phase 0 has almost no logic, so testing means: **everything starts, the pieces t
 
 **Goal:** the core loop works through the API: ask → answer → vote → pick best answer.
 
-**Endpoints** _(first draft)_
+**Endpoints** _(built; try them at http://localhost:8000/docs)_
 - `POST /questions`, `GET /questions/{id}`, `GET /feed?filter=recent|unanswered`
 - `POST /questions/{id}/answers`, `POST /answers/{id}/comments`
 - `POST /votes` (questions or answers, +1/−1, one per user)
@@ -106,10 +106,13 @@ Phase 0 has almost no logic, so testing means: **everything starts, the pieces t
 - `GET /players/search?q=` (for tagging players in a post)
 
 **Tasks**
-- [ ] Input validation (title/body length, valid player ids)
-- [ ] Reputation points: +N for upvotes, +M for best answer _(pick numbers)_
-- [ ] Rate limits on posting and voting
-- [ ] Tests for each endpoint, plus the edge cases: double voting, voting on your own post, non-asker picking best answer, deleted user
+- [x] Input validation (title/body length, valid player ids)
+- [x] Reputation points: +10 answer upvote, +5 question upvote, −2 downvote, +15 best answer (`app/reputation.py`)
+- [x] Rate limits on posting and voting (per user per hour: 10 questions, 30 answers, 60 comments, 200 votes)
+- [x] Tests for each endpoint, plus the edge cases: double voting, voting on your own post, non-asker picking best answer, deleted user
+
+- [x] Dev login: the `X-Dev-User` header picks a user (replaced by Cognito in Phase 7)
+- [x] Votes stay correct when many people vote at once (row lock; tested with 10 simultaneous votes)
 
 **Done when:** all tests pass and the whole loop works using the API docs page (`/docs`).
 

@@ -51,7 +51,7 @@ Then create the tables, load NFL players from Sleeper, and add sample data:
 ```
 
 Check http://localhost:8000/health shows `{"status":"ok"}` and http://localhost:8000/health/db shows `{"status":"ok"}`.
-API docs: http://localhost:8000/docs
+API docs: http://localhost:8000/docs. To act as a user there, type a username (e.g. `ppr_prophet`, from `GET /auth/dev-users`) in the **X-Dev-User** field. This fake login is only for building; real login comes in Phase 7.
 
 ### 4. Frontend (in a second terminal)
 

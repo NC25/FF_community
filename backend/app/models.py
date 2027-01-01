@@ -253,6 +253,8 @@ class QuestionPlayer(Base):
     question_id: Mapped[int] = mapped_column(ForeignKey("questions.id", ondelete="CASCADE"), primary_key=True)
     player_id: Mapped[str] = mapped_column(ForeignKey("players.id"), primary_key=True, index=True)
 
+    player: Mapped[Player] = relationship()
+
 
 class Answer(Base):
     __tablename__ = "answers"
@@ -286,6 +288,8 @@ class Comment(Base):
     body: Mapped[str] = mapped_column(Text)
     created_at: Mapped[datetime] = _created()
     deleted_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+
+    author: Mapped[User] = relationship()
 
 
 class Vote(Base):
