@@ -84,11 +84,11 @@ Phase 0 has almost no logic, so testing means: **everything starts, the pieces t
 **Goal:** every table from DESIGN.md section 6 exists, with sample data.
 
 **Tasks**
-- [ ] Tables: User, Question, Answer, Vote, Player, League, Roster, Transaction, LinkedAccount, ScreenshotImport
-- [ ] Question stores a **snapshot** of the league context (roster at the time of posting)
-- [ ] First Alembic migration
-- [ ] Load NFL players from Sleeper's player list (`GET /players/nfl`, once a day at most) into Player
-- [ ] Seed script: fake users, leagues, questions and answers for local testing
+- [x] Tables: User, Question, Answer, Comment, Vote, Player, League, Roster, RosterPlayer, Transaction, LinkedAccount, ScreenshotImport, QuestionPlayer, DataImport
+- [x] Question stores a **snapshot** of the league context (roster at the time of posting)
+- [x] First Alembic migration
+- [x] Load NFL players from Sleeper's player list (`GET /players/nfl`, once a day at most) into Player
+- [x] Seed script: fake users, leagues, questions and answers for local testing
 
 **Done when:** one command rebuilds the database with seed data; tests check that the tables and relationships work (e.g. deleting a user doesn't break their answers).
 

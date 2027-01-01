@@ -26,11 +26,11 @@ Pick one:
 ### 2. Create the database (Postgres.app or Homebrew only)
 
 ```bash
-psql postgres -c "CREATE ROLE ffcommunity LOGIN PASSWORD 'ffcommunity';"
+psql postgres -c "CREATE ROLE ffcommunity LOGIN CREATEDB PASSWORD 'ffcommunity';"
 createdb -O ffcommunity ffcommunity
 ```
 
-This login is for your laptop only. Real passwords never go in this repo.
+This login is for your laptop only. Real passwords never go in this repo. (`CREATEDB` lets the tests create their own separate database, `ffcommunity_test`.)
 
 ### 3. Backend
 
@@ -40,6 +40,14 @@ cp .env.example .env
 python3 -m venv .venv
 .venv/bin/pip install -r requirements-dev.txt
 .venv/bin/uvicorn app.main:app --reload --port 8000
+```
+
+Then create the tables, load NFL players from Sleeper, and add sample data:
+
+```bash
+.venv/bin/alembic upgrade head
+.venv/bin/python -m app.sources.sleeper players   # at most once a day (Sleeper's rule)
+.venv/bin/python -m app.seed                      # fake users, leagues and questions
 ```
 
 Check http://localhost:8000/health shows `{"status":"ok"}` and http://localhost:8000/health/db shows `{"status":"ok"}`.
@@ -64,4 +72,18 @@ cd backend && .venv/bin/pytest -m "not db"   # only tests that don't need Postgr
 cd frontend && npm test
 ```
 
+Tests use their own database (`ffcommunity_test`), so they never touch your development data.
 Tests also run on GitHub for every push (see the **Actions** tab).
+
+## Changing the database tables
+
+1. Edit `backend/app/models.py`.
+2. `cd backend && .venv/bin/alembic revision --autogenerate -m "describe the change"`
+3. Read the new file in `backend/migrations/versions/` (autogenerate can miss things).
+4. `.venv/bin/alembic upgrade head`
+
+A test fails if `models.py` and the migrations don't match.
+
+## Data credits
+
+NFL player data comes from the [Sleeper API](https://docs.sleeper.com) (free for non-commercial use).

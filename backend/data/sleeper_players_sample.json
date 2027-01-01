@@ -1,0 +1,649 @@
+{
+ "10859": {
+  "active": true,
+  "fantasy_positions": [
+   "TE"
+  ],
+  "first_name": "Sam",
+  "full_name": "Sam LaPorta",
+  "injury_status": null,
+  "last_name": "LaPorta",
+  "number": 87,
+  "player_id": "10859",
+  "position": "TE",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "DET",
+  "years_exp": 3
+ },
+ "11525": {
+  "active": true,
+  "fantasy_positions": [
+   "P"
+  ],
+  "first_name": "Daniel",
+  "full_name": "Daniel Whelan",
+  "injury_status": null,
+  "last_name": "Whelan",
+  "number": 0,
+  "player_id": "11525",
+  "position": "P",
+  "sport": "nfl",
+  "status": "Active",
+  "team": null,
+  "years_exp": 4
+ },
+ "11533": {
+  "active": true,
+  "fantasy_positions": [
+   "K"
+  ],
+  "first_name": "Brandon",
+  "full_name": "Brandon Aubrey",
+  "injury_status": null,
+  "last_name": "Aubrey",
+  "number": 17,
+  "player_id": "11533",
+  "position": "K",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "DAL",
+  "years_exp": 3
+ },
+ "11564": {
+  "active": true,
+  "fantasy_positions": [
+   "QB"
+  ],
+  "first_name": "Drake",
+  "full_name": "Drake Maye",
+  "injury_status": "Out",
+  "last_name": "Maye",
+  "number": 10,
+  "player_id": "11564",
+  "position": "QB",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "NE",
+  "years_exp": 2
+ },
+ "11566": {
+  "active": true,
+  "fantasy_positions": [
+   "QB"
+  ],
+  "first_name": "Jayden",
+  "full_name": "Jayden Daniels",
+  "injury_status": null,
+  "last_name": "Daniels",
+  "number": 5,
+  "player_id": "11566",
+  "position": "QB",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "WAS",
+  "years_exp": 2
+ },
+ "11604": {
+  "active": true,
+  "fantasy_positions": [
+   "TE"
+  ],
+  "first_name": "Brock",
+  "full_name": "Brock Bowers",
+  "injury_status": null,
+  "last_name": "Bowers",
+  "number": 89,
+  "player_id": "11604",
+  "position": "TE",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "LV",
+  "years_exp": 2
+ },
+ "11632": {
+  "active": true,
+  "fantasy_positions": [
+   "WR"
+  ],
+  "first_name": "Malik",
+  "full_name": "Malik Nabers",
+  "injury_status": null,
+  "last_name": "Nabers",
+  "number": 1,
+  "player_id": "11632",
+  "position": "WR",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "NYG",
+  "years_exp": 2
+ },
+ "12526": {
+  "active": true,
+  "fantasy_positions": [
+   "WR"
+  ],
+  "first_name": "Tetairoa",
+  "full_name": "Tetairoa McMillan",
+  "injury_status": null,
+  "last_name": "McMillan",
+  "number": 4,
+  "player_id": "12526",
+  "position": "WR",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "CAR",
+  "years_exp": 1
+ },
+ "12527": {
+  "active": true,
+  "fantasy_positions": [
+   "RB"
+  ],
+  "first_name": "Ashton",
+  "full_name": "Ashton Jeanty",
+  "injury_status": null,
+  "last_name": "Jeanty",
+  "number": 2,
+  "player_id": "12527",
+  "position": "RB",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "LV",
+  "years_exp": 1
+ },
+ "13524": {
+  "active": true,
+  "fantasy_positions": [
+   "LB"
+  ],
+  "first_name": "Justin",
+  "full_name": "Justin Jefferson",
+  "injury_status": null,
+  "last_name": "Jefferson",
+  "number": 17,
+  "player_id": "13524",
+  "position": "LB",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "CLE",
+  "years_exp": 0
+ },
+ "1466": {
+  "active": true,
+  "fantasy_positions": [
+   "TE"
+  ],
+  "first_name": "Travis",
+  "full_name": "Travis Kelce",
+  "injury_status": null,
+  "last_name": "Kelce",
+  "number": 87,
+  "player_id": "1466",
+  "position": "TE",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "KC",
+  "years_exp": 13
+ },
+ "2881": {
+  "active": false,
+  "fantasy_positions": [
+   "WR"
+  ],
+  "first_name": "Tyler",
+  "full_name": "Tyler Slavin",
+  "injury_status": null,
+  "last_name": "Slavin",
+  "number": 13,
+  "player_id": "2881",
+  "position": "WR",
+  "sport": "nfl",
+  "status": "Inactive",
+  "team": null,
+  "years_exp": 1
+ },
+ "3198": {
+  "active": true,
+  "fantasy_positions": [
+   "RB"
+  ],
+  "first_name": "Derrick",
+  "full_name": "Derrick Henry",
+  "injury_status": null,
+  "last_name": "Henry",
+  "number": 22,
+  "player_id": "3198",
+  "position": "RB",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "BAL",
+  "years_exp": 10
+ },
+ "3356": {
+  "active": true,
+  "fantasy_positions": [
+   "OL",
+   "OT"
+  ],
+  "first_name": "Kyle",
+  "full_name": "Kyle Murphy",
+  "injury_status": null,
+  "last_name": "Murphy",
+  "number": 79,
+  "player_id": "3356",
+  "position": "OT",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "NO",
+  "years_exp": 6
+ },
+ "4034": {
+  "active": true,
+  "fantasy_positions": [
+   "RB"
+  ],
+  "first_name": "Christian",
+  "full_name": "Christian McCaffrey",
+  "injury_status": "Doubtful",
+  "last_name": "McCaffrey",
+  "number": 23,
+  "player_id": "4034",
+  "position": "RB",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "SF",
+  "years_exp": 9
+ },
+ "4046": {
+  "active": true,
+  "fantasy_positions": [
+   "QB"
+  ],
+  "first_name": "Patrick",
+  "full_name": "Patrick Mahomes",
+  "injury_status": null,
+  "last_name": "Mahomes",
+  "number": 15,
+  "player_id": "4046",
+  "position": "QB",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "KC",
+  "years_exp": 9
+ },
+ "4866": {
+  "active": true,
+  "fantasy_positions": [
+   "RB"
+  ],
+  "first_name": "Saquon",
+  "full_name": "Saquon Barkley",
+  "injury_status": "IR",
+  "last_name": "Barkley",
+  "number": 26,
+  "player_id": "4866",
+  "position": "RB",
+  "sport": "nfl",
+  "status": "Inactive",
+  "team": "PHI",
+  "years_exp": 8
+ },
+ "4881": {
+  "active": true,
+  "fantasy_positions": [
+   "QB"
+  ],
+  "first_name": "Lamar",
+  "full_name": "Lamar Jackson",
+  "injury_status": "IR",
+  "last_name": "Jackson",
+  "number": 8,
+  "player_id": "4881",
+  "position": "QB",
+  "sport": "nfl",
+  "status": "Inactive",
+  "team": "BAL",
+  "years_exp": 8
+ },
+ "4984": {
+  "active": true,
+  "fantasy_positions": [
+   "QB"
+  ],
+  "first_name": "Josh",
+  "full_name": "Josh Allen",
+  "injury_status": null,
+  "last_name": "Allen",
+  "number": 17,
+  "player_id": "4984",
+  "position": "QB",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "BUF",
+  "years_exp": 8
+ },
+ "6770": {
+  "active": true,
+  "fantasy_positions": [
+   "QB"
+  ],
+  "first_name": "Joe",
+  "full_name": "Joe Burrow",
+  "injury_status": null,
+  "last_name": "Burrow",
+  "number": 9,
+  "player_id": "6770",
+  "position": "QB",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "CIN",
+  "years_exp": 6
+ },
+ "6786": {
+  "active": true,
+  "fantasy_positions": [
+   "WR"
+  ],
+  "first_name": "CeeDee",
+  "full_name": "CeeDee Lamb",
+  "injury_status": "Questionable",
+  "last_name": "Lamb",
+  "number": 88,
+  "player_id": "6786",
+  "position": "WR",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "DAL",
+  "years_exp": 6
+ },
+ "6794": {
+  "active": true,
+  "fantasy_positions": [
+   "WR"
+  ],
+  "first_name": "Justin",
+  "full_name": "Justin Jefferson",
+  "injury_status": null,
+  "last_name": "Jefferson",
+  "number": 18,
+  "player_id": "6794",
+  "position": "WR",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "MIN",
+  "years_exp": 6
+ },
+ "6904": {
+  "active": true,
+  "fantasy_positions": [
+   "QB"
+  ],
+  "first_name": "Jalen",
+  "full_name": "Jalen Hurts",
+  "injury_status": "IR",
+  "last_name": "Hurts",
+  "number": 1,
+  "player_id": "6904",
+  "position": "QB",
+  "sport": "nfl",
+  "status": "Inactive",
+  "team": "PHI",
+  "years_exp": 6
+ },
+ "6994": {
+  "active": true,
+  "fantasy_positions": [
+   "DB"
+  ],
+  "first_name": "Lamar",
+  "full_name": "Lamar Jackson",
+  "injury_status": null,
+  "last_name": "Jackson",
+  "number": 38,
+  "player_id": "6994",
+  "position": "CB",
+  "sport": "nfl",
+  "status": "Active",
+  "team": null,
+  "years_exp": 5
+ },
+ "7547": {
+  "active": true,
+  "fantasy_positions": [
+   "WR"
+  ],
+  "first_name": "Amon-Ra",
+  "full_name": "Amon-Ra St. Brown",
+  "injury_status": null,
+  "last_name": "St. Brown",
+  "number": 14,
+  "player_id": "7547",
+  "position": "WR",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "DET",
+  "years_exp": 5
+ },
+ "7564": {
+  "active": true,
+  "fantasy_positions": [
+   "WR"
+  ],
+  "first_name": "Ja'Marr",
+  "full_name": "Ja'Marr Chase",
+  "injury_status": null,
+  "last_name": "Chase",
+  "number": 1,
+  "player_id": "7564",
+  "position": "WR",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "CIN",
+  "years_exp": 5
+ },
+ "8130": {
+  "active": true,
+  "fantasy_positions": [
+   "TE"
+  ],
+  "first_name": "Trey",
+  "full_name": "Trey McBride",
+  "injury_status": "Questionable",
+  "last_name": "McBride",
+  "number": 85,
+  "player_id": "8130",
+  "position": "TE",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "ARI",
+  "years_exp": 4
+ },
+ "8146": {
+  "active": true,
+  "fantasy_positions": [
+   "WR"
+  ],
+  "first_name": "Garrett",
+  "full_name": "Garrett Wilson",
+  "injury_status": null,
+  "last_name": "Wilson",
+  "number": 5,
+  "player_id": "8146",
+  "position": "WR",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "NYJ",
+  "years_exp": 4
+ },
+ "8183": {
+  "active": true,
+  "fantasy_positions": [
+   "QB"
+  ],
+  "first_name": "Brock",
+  "full_name": "Brock Purdy",
+  "injury_status": null,
+  "last_name": "Purdy",
+  "number": 13,
+  "player_id": "8183",
+  "position": "QB",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "SF",
+  "years_exp": 4
+ },
+ "8259": {
+  "active": true,
+  "fantasy_positions": [
+   "K"
+  ],
+  "first_name": "Cameron",
+  "full_name": "Cameron Dicker",
+  "injury_status": null,
+  "last_name": "Dicker",
+  "number": 11,
+  "player_id": "8259",
+  "position": "K",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "LAC",
+  "years_exp": 4
+ },
+ "9221": {
+  "active": true,
+  "fantasy_positions": [
+   "RB"
+  ],
+  "first_name": "Jahmyr",
+  "full_name": "Jahmyr Gibbs",
+  "injury_status": "Questionable",
+  "last_name": "Gibbs",
+  "number": 0,
+  "player_id": "9221",
+  "position": "RB",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "DET",
+  "years_exp": 3
+ },
+ "9226": {
+  "active": true,
+  "fantasy_positions": [
+   "RB"
+  ],
+  "first_name": "De'Von",
+  "full_name": "De'Von Achane",
+  "injury_status": "IR",
+  "last_name": "Achane",
+  "number": 28,
+  "player_id": "9226",
+  "position": "RB",
+  "sport": "nfl",
+  "status": "Inactive",
+  "team": "MIA",
+  "years_exp": 3
+ },
+ "9488": {
+  "active": true,
+  "fantasy_positions": [
+   "WR"
+  ],
+  "first_name": "Jaxon",
+  "full_name": "Jaxon Smith-Njigba",
+  "injury_status": null,
+  "last_name": "Smith-Njigba",
+  "number": 11,
+  "player_id": "9488",
+  "position": "WR",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "SEA",
+  "years_exp": 3
+ },
+ "9493": {
+  "active": true,
+  "fantasy_positions": [
+   "WR"
+  ],
+  "first_name": "Puka",
+  "full_name": "Puka Nacua",
+  "injury_status": "IR",
+  "last_name": "Nacua",
+  "number": 12,
+  "player_id": "9493",
+  "position": "WR",
+  "sport": "nfl",
+  "status": "Inactive",
+  "team": "LAR",
+  "years_exp": 3
+ },
+ "9509": {
+  "active": true,
+  "fantasy_positions": [
+   "RB"
+  ],
+  "first_name": "Bijan",
+  "full_name": "Bijan Robinson",
+  "injury_status": null,
+  "last_name": "Robinson",
+  "number": 7,
+  "player_id": "9509",
+  "position": "RB",
+  "sport": "nfl",
+  "status": "Active",
+  "team": "ATL",
+  "years_exp": 3
+ },
+ "KC": {
+  "active": true,
+  "fantasy_positions": [
+   "DEF"
+  ],
+  "first_name": "Kansas City",
+  "full_name": null,
+  "injury_status": null,
+  "last_name": "Chiefs",
+  "number": null,
+  "player_id": "KC",
+  "position": "DEF",
+  "sport": "nfl",
+  "status": null,
+  "team": "KC",
+  "years_exp": null
+ },
+ "PHI": {
+  "active": true,
+  "fantasy_positions": [
+   "DEF"
+  ],
+  "first_name": "Philadelphia",
+  "full_name": null,
+  "injury_status": null,
+  "last_name": "Eagles",
+  "number": null,
+  "player_id": "PHI",
+  "position": "DEF",
+  "sport": "nfl",
+  "status": null,
+  "team": "PHI",
+  "years_exp": null
+ },
+ "SF": {
+  "active": true,
+  "fantasy_positions": [
+   "DEF"
+  ],
+  "first_name": "San Francisco",
+  "full_name": null,
+  "injury_status": null,
+  "last_name": "49ers",
+  "number": null,
+  "player_id": "SF",
+  "position": "DEF",
+  "sport": "nfl",
+  "status": null,
+  "team": "SF",
+  "years_exp": null
+ }
+}
