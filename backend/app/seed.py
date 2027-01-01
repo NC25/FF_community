@@ -33,6 +33,7 @@ from .models import (
     Vote,
 )
 from .sources.sleeper import import_players
+from .votes import choose_best_answer, set_vote
 
 log = logging.getLogger("seed")
 
@@ -151,20 +152,17 @@ def seed(db: Session) -> dict:
         return q
 
     def answer(q, author, body, best=False):
-        a = Answer(question_id=q.id, author_id=users[author].id, body=body, is_best=best)
+        a = Answer(question_id=q.id, author_id=users[author].id, body=body)
         db.add(a)
         q.answer_count += 1
-        if best:
-            q.status = "answered"
         db.flush()
+        if best:  # same rules and points as the app (app/votes.py)
+            choose_best_answer(db, q.author_id, q.id, a.id)
         return a
 
     def vote(voter, target, value=1):
         kind = "question" if isinstance(target, Question) else "answer"
-        db.add(Vote(user_id=users[voter].id, target_type=kind, target_id=target.id, value=value))
-        target.score += value
-        if kind == "answer" and value > 0:
-            db.get(User, target.author_id).reputation += 10
+        set_vote(db, users[voter].id, kind, target.id, value)
 
     q1 = ask("waiver_wire_wizard", "Start Derrick Henry or Garrett Wilson in my FLEX?",
              "Full PPR. Henry has a tough run defense this week, Wilson's QB situation is shaky. Who goes in the FLEX?",

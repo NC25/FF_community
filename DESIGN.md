@@ -33,6 +33,8 @@ Reddit is just not convenient, you have to browse throguh a large section of pos
 | _(add more)_ | | |
 There can be reputation points, simialr to reddit karma and stuff
 
+**Reputation points (decided 2026-12-31):** +10 when your answer is upvoted, +5 when your question is upvoted, −2 for a downvote, +15 when your answer is picked as best (none for picking your own).
+
 ## 4. Features
 
 ### MVP (v1)

@@ -10,6 +10,9 @@ class Settings(BaseSettings):
 
     database_url: str = "postgresql+psycopg://ffcommunity:ffcommunity@localhost:5432/ffcommunity"
     cors_origins: str = "http://localhost:5173"  # comma-separated
+    # "dev": pick any user with the X-Dev-User header (fake login while building). Replaced by
+    # Cognito in Phase 7; never use "dev" on a real server.
+    auth_mode: str = "dev"
 
     @property
     def cors_origin_list(self) -> list[str]:
