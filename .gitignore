@@ -1,0 +1,21 @@
+# Secrets: never commit these (copy .env.example to .env instead)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+dist/
+coverage/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+*.tsbuildinfo

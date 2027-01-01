@@ -1,0 +1,14 @@
+# Optional: run Postgres in Docker instead of Homebrew (see README).
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: ffcommunity
+      POSTGRES_PASSWORD: ffcommunity
+      POSTGRES_DB: ffcommunity
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:
