@@ -1,24 +1,30 @@
-import { useEffect, useState } from "react";
-import { checkHealth } from "./api";
-
-type Status = "checking" | "ok" | "down";
+import { Link, Route, Routes } from "react-router-dom";
+import Layout from "./components/Layout";
+import AskPage from "./pages/AskPage";
+import FeedPage from "./pages/FeedPage";
+import LoginPage from "./pages/LoginPage";
+import ProfilePage from "./pages/ProfilePage";
+import QuestionPage from "./pages/QuestionPage";
 
 export default function App() {
-  const [status, setStatus] = useState<Status>("checking");
-
-  useEffect(() => {
-    checkHealth().then((ok) => setStatus(ok ? "ok" : "down"));
-  }, []);
-
   return (
-    <main className="page">
-      <h1>FF_community</h1>
-      <p className="tagline">Fantasy football questions, answered by people who get your league.</p>
-      <p role="status" className={`status status-${status}`}>
-        {status === "checking" && "Checking the API…"}
-        {status === "ok" && "API OK"}
-        {status === "down" && "Can't reach the API. Is the backend running?"}
-      </p>
-    </main>
+    <Routes>
+      <Route element={<Layout />}>
+        <Route index element={<FeedPage />} />
+        <Route path="questions/:id" element={<QuestionPage />} />
+        <Route path="ask" element={<AskPage />} />
+        <Route path="login" element={<LoginPage />} />
+        <Route path="me" element={<ProfilePage />} />
+        <Route
+          path="*"
+          element={
+            <div className="empty">
+              <p>Page not found.</p>
+              <Link to="/">Back to questions</Link>
+            </div>
+          }
+        />
+      </Route>
+    </Routes>
   );
 }

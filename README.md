@@ -70,7 +70,11 @@ Open http://localhost:5173. It should say **API OK**.
 cd backend && .venv/bin/pytest          # all backend tests (needs Postgres running)
 cd backend && .venv/bin/pytest -m "not db"   # only tests that don't need Postgres
 cd frontend && npm test
+cd frontend && npm run test:e2e        # real browser, phone-sized: the whole ask → answer → best answer loop
 ```
+
+The end-to-end test starts its own API (port 8001) and website (port 5174) with a throwaway
+`ffcommunity_e2e` database, and uses your installed Chrome.
 
 Tests use their own database (`ffcommunity_test`), so they never touch your development data.
 Tests also run on GitHub for every push (see the **Actions** tab).
